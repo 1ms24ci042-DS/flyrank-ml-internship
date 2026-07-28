@@ -56,7 +56,8 @@ Sustained decline	0.739	0.371	0.494
 
 Feature importance (final model): fairly evenly distributed — pos_last30 (0.176), imp_prev30 (0.168), anon_share (0.167), rare_share (0.161), top_query_share (0.129), ctr_last30 (0.101), visible_queries (0.098). Notably more even than the single-window model, where position and CTR alone dominated — suggesting query-mix signals matter more for structural, sustained decline than for short-term dips.
 
-[Insert here: a bar chart of feature importances, and a confusion matrix heatmap for the final model — both easy to generate from importances_v3 and y_te3/model_v3.predict(X_te3) already in your notebook using matplotlib/seaborn.]
+![Feature Importance](feature_importance.png)
+     ![Confusion Matrix](confusion_matrix.png)
 
 Limitations & Honest Framing
 This is decision-support, not ground truth. A 73.9% precision means roughly 1 in 4 flagged items is a false alarm — flagged items should prompt a human look, not an automatic action.
@@ -78,7 +79,7 @@ Given the recall limitation above, this list should be treated as a starting poi
 Reproducibility
 Notebooks: work/ in the accompanying repository contains every weekly assignment notebook plus the capstone notebook used to produce this paper.
 Repo: https://github.com/1ms24ci042-DS/flyrank-ml-internship.git
-Deployed paper URL: [Insert once deployed — also goes in submission/paper_url.txt at your repo root.]
+Deployed paper URL: https://1ms24ci042-ds.github.io/flyrank-ml-internship/
 Acknowledgments & Data Credit
 
 Built on the FlyRank ML Internship dataset. Data provided by FlyRank.
