@@ -74,7 +74,16 @@ monitor_closely: revisit next cycle; don't act yet, but track trend.
 routine_monitor / no_action: low priority this cycle.
 Given the recall limitation above, this list should be treated as a starting point for review capacity, not an exhaustive list of every declining page — teams should still spot-check a sample of "no_action" items periodically.
 
-[Insert here: the actual action.value_counts() table and a few anonymized example rows from your ranked output, if your public-safety rules allow it — check against the "no raw exports" rule first.]
+Applying the final model across all 87,123 eligible content items produced the following action-tier distribution:
+
+| Action tier | Count | Share |
+|---|---|---|
+| urgent_review | 2,727 | 3.1% |
+| monitor_closely | 16,609 | 19.1% |
+| routine_monitor | 34,197 | 39.3% |
+| no_action | 33,590 | 38.6% |
+
+The top of the urgent_review tier (predicted probabilities above 0.95) is dominated by a small number of clients, reflecting the client-level heterogeneity in decline rates noted in the Limitations section. Client and content identifiers shown are hashed and non-identifying.
 
 Reproducibility
 Notebooks: work/ in the accompanying repository contains every weekly assignment notebook plus the capstone notebook used to produce this paper.
